@@ -1,0 +1,363 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.support{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+}
+.support p a{
+    text-decoration: none;
+}
+.support p a:hover{
+    text-decoration: underline;
+}
+.support p a:visited:hover{
+    color: blue;
+}
+.support p a:visited{
+    color: #000;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 20px;
+    align-items: center;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+}
+nav ul li a:hover{
+    color: blue;
+    text-decoration: underline;
+}
+.logo{
+    display: flex;
+    gap: 50px;
+}
+nav ul a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+.search{
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.search input{
+    padding: 13px 3px;
+    border-radius: 35px;
+    border: transparent;
+}
+.search input:hover{
+    border: 1px dashed;
+}
+.search .bi-search{
+    position: absolute;
+    top: 14px;
+    left: 10px;
+    font-size: 15px;
+}
+input::placeholder{
+    font-size: 15px;
+    padding-left: 35px
+}
+.bi{
+    font-size: 25px;
+}
+.video{
+    position: relative;
+}
+.video video{
+    width: 100%;
+    height: 80vh;
+    object-fit: cover;
+}
+.video .text{
+    /* border: solid; */
+    position: absolute;
+    top: 65%;
+    left: 53%;
+}
+.video a {
+    text-decoration: none;
+    border-bottom: 1px solid black; 
+    padding-bottom: 5px; 
+}
+
+.video .text a:visited{
+    color: black;
+}
+.video .text button{
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin-left: 10px;
+}
+.image{
+    width: 100%;
+}
+.image img{
+    width: 100%;
+}
+.tv{
+    width: 100%;
+    position: relative;
+}
+.tv .text{
+    position: absolute;
+    top: 50%;
+    left: 60px;
+}
+.tv .text h1{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+.tv .text p{
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+.tv .text a,.washing .text a{
+    font-size: 15px;
+}
+.tv .text a:visited,.washing .text a:visited{
+    color: black;
+}
+.tv .text a:hover{
+    text-decoration: underline;
+}
+.tv .text button,.washing .text button{
+    padding: 10px 15px;
+    border-radius: 30px;
+    background-color: transparent;
+    margin-left: 20px;
+}
+.image{
+    position: relative;
+}
+.image .text{
+    position: absolute;
+    top: 50%;
+    left: 60px;
+}
+.image .text h1{
+    font-size: 60px;
+    max-width: 350px;
+}
+.image .text p{
+    font-size: 28px;
+    max-width: 350px;
+}
+.image .text button{
+    padding: 8px 20px;
+    background-color: transparent;
+    border-radius: 30px;
+    margin-top: 20px;
+    border: solid 1px black;
+}
+.washing{
+    position: relative;
+}
+.washing .text{
+    position: absolute;
+    right: 200px;
+    top: 30%;
+}
+.washing .text h1{
+    color: #fff;
+    font-size: 50px;
+    max-width: 400px;
+}
+.washing .text p{
+    color: #fff;
+    margin-top: 15px;
+    font-size: 30px;
+}
+.washing .text a{
+    margin-top: 15px;
+    color: #fff;
+}
+.washing .text a:visited{
+    color: #fff;
+}
+.washing .text button{
+    margin-top: 20px;
+    background-color: transparent;
+    border: 1px solid #fff;
+    color: white;
+}
+.washing .text button:hover{
+    background-color: white;
+    color: black;
+}
+.image .text button:hover{
+    background-color: #000;
+    color: #fff;
+}
+.demo_section{
+    position: relative;
+    width: 321px;
+    height: 321px;
+    overflow: hidden;
+}
+.demo_section img{
+    width: 100%;
+    transition: transform 2s ease;
+}
+.demo_section img:hover{
+    transform: scale(1.1);
+    /* z-index: -1; */
+}
+.demo_section h1{
+    position: absolute;
+    top: 15px;
+    left: 50px;
+    z-index: 5;
+}
+.demo{
+    display: flex;
+    justify-content: space-between;
+}
+.demo_section {
+    position: relative;
+    width: 321px;
+    height: 321px;
+}
+/* hidden by opacity (not display) so it can animate */
+.demo_section .buy{
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%) translateY(10px);
+  padding: 10px 20px;
+  background: black;
+  color: white;
+  border: 1px solid;
+  border-radius: 30px;
+  cursor: pointer;
+
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 2s ease, transform 2s ease;
+  z-index: 2;
+}
+
+.demo_section:hover .buy{
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+.images{
+    width: 304px;
+    height: 417px;
+}
+.images img{
+    width: 100%;
+    background-color: #f7f7f7;
+}
+.recommendation .images figcaption,.explore .images figcaption{
+    font-size: 25px;
+    font-weight: 550;
+}
+.recommendation .images p{
+    font-size: 25px;
+    margin-top: 10px;
+    font-weight: 600;
+}
+.recommendation h1,
+.explore h1{
+    font-size: 40px;
+}
+.recom_images{
+    display: flex;
+    justify-content: space-around;
+}
+.recommendation .images img,.explore .images img{
+    transition: transform 0.5s ease;
+    cursor: pointer;
+}
+
+.recommendation .images img:hover,.explore .images img:hover{
+    transform: scale(1.05);
+    object-fit: cover;
+}
+.desc{
+    width: 100%;
+    height: 30vh;
+    background-color: #f7f7f7;
+    padding: 30px 30px;
+}
+.desc p{
+    font-size: 13px;
+}
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  margin-top: 30px;
+  border-top: 1px solid #ccc;  
+}
+
+.footer-column {
+  padding: 0 20px;
+  border-right: 1px solid #ccc; 
+}
+
+.footer-column:last-child {
+  border-right: none;
+}
+
+.footer-column h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.footer-container .items ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-left: 0;
+  margin-top: 10px;
+}
+
+.footer-container .items ul li {
+  list-style: none;
+}
+
+.footer-container .items ul li a {
+  text-decoration: none;
+  color: #000;
+  font-size: 14px;
+}
+.footer-container .items ul li a:visited {
+  color: #000000a1;
+}
+
+.footer-container .items ul li a:hover {
+  text-decoration: underline;
+}
+.last{
+    margin-top: 20px;
+}
+.last-one{
+    margin-bottom: 20px;
+}
+img[alt="telecaller"]{
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    position: fixed;
+    bottom: 100px;
+    right: 10px;
+    object-fit: cover;
+    border: 1px solid green;
+}

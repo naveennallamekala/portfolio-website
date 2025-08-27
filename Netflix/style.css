@@ -1,0 +1,304 @@
+@font-face {
+    font-family: netflix;
+    src: url(./NetflixSans-Bold.otf);
+};
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #000;
+    color: #fff;
+}
+.header{
+    height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url(./image.png);
+    background-size: cover;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 130px;
+    flex-wrap: wrap;
+}
+nav .logo img{
+    width: 150px;
+    cursor: pointer;
+}
+nav .lang button{
+    padding: 7px 20px;
+    font-size: 12px;
+    border-radius: 4px;
+    margin-left: 10px;
+    cursor: pointer;
+    color: #fff;
+    background-color: rgb(229, 9, 20);
+    border: 0;
+}
+.lang .language{
+    background: transparent;
+    border: 1px solid #fff;
+    padding: 7px 10px;
+}
+.lang .language img{
+    width: 10px;
+    padding-bottom: 1px;
+}
+.lang .language svg{
+    width: 10px;
+    margin-right: 5px;
+    padding-top: 6px;
+}
+.header-content{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+    /* margin-top: 100px; */
+}
+.header-content h1{
+    font-size: 60px;
+    font-weight:900;
+    /* border: solid; */
+    font-family: netflix,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif;
+}
+.header-content h3{
+    font-size: 23px;
+    /* border: solid; */
+    font-family: netflix,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif;
+}
+.header-content p{
+    font-size: 20px;
+}
+/* .email{
+    background-color: #fff;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+.email input{
+    border: 0;
+    margin-left: 20px;
+}
+.email button{
+    background-color: rgb(229, 9, 20);
+    border: 0;
+    color: #fff;
+    font-size:16px;
+    padding: 15px 30px;
+} */
+
+.email button{
+    background-color: rgb(229, 9, 20);
+    border: 0;
+    color: #fff;
+    font-size:16px;
+    padding: 15px 30px;
+}
+.email input{
+    padding: 15px 70px;
+    background-color: transparent;
+    border: 1px solid #fff;
+    border-radius: 4px;
+    background-color: rgb(34, 33, 33);
+    opacity: 0.7;}
+.cards{
+    height: 50vh;
+    width: 100%;
+}
+.container{
+    height: 250px;
+    width: 180px;
+    position: relative;
+    margin-left: 30px;
+    transition: 0.3s;
+    border-radius: 5px;
+    /* overflow: hidden;    */
+}
+.container:hover{
+transform: scale(1.03);
+}
+img{
+width: 100%;
+height: 100%;
+overflow: hidden;
+}
+span{
+color: #000;
+position: absolute;
+/* top: 8px; */
+left: -27px;
+bottom: 12px;
+font-weight: 600;
+/* font-size: 4rem; */
+font-size: 8rem;
+-webkit-text-stroke: 1px #fff;       
+}
+.cards{
+display: flex;
+flex-wrap: wrap;
+gap: 10px;
+margin-top: 50px;
+/* border: solid white; */
+}
+.card{
+overflow: hidden;
+}
+.card_section{
+margin-top: 40px;
+margin-left: 120px ;
+}
+.reasons{
+height: 50vh;
+width: 100%;
+padding: 20px;
+}
+.reasons>h1{
+margin-left: 100px;
+/* border: solid #fff; */
+}
+.reasons .card1{
+height:300px;
+width: 260px;
+font-family: netflix,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif;
+border-radius: 10px;
+background-image:linear-gradient( 149deg, #192247 0%, #210e17 96.86% );
+position: relative;
+}
+.reasons .card1 h1{
+font-size: 25px;
+padding: 10px;
+}
+.reasons .card1 p{
+font-size: 15px;
+padding: 10px;
+color: grey;
+}
+.reasons .card1 svg{
+/* margin-left: 150px;
+margin-top: 40px; */
+position: absolute;
+bottom: 15px;
+right: 10px;
+}
+.cards_block{
+display: flex;
+justify-content: space-between;
+margin: 0 120px;
+flex-wrap: wrap;
+}
+/* Faq */
+.faq{
+    margin-top: 100px;
+    margin-left: 120px;
+}
+details {
+border: 1px solid #444;
+margin: 10px auto;
+width: 1000px;
+/* border-radius: 5px; */
+background: #222;
+padding: 25px;
+margin-left: 50px;
+}
+details:hover{
+    background-color: #444;
+}
+summary {
+cursor: pointer;
+font-size: 25px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+summary::after {
+content: "+";
+font-size: 24px;
+transition: transform 0.3s;
+}
+details[open] summary::after {
+content: "x";
+}
+p {
+margin-top: 10px;
+color: #ddd;
+font-size: 20px;
+}
+.ready1{
+    margin-top: 50px;
+    margin-left: 300px;
+}
+.ready1 p{
+    margin-left: 100px;
+}
+.email-signup button{
+    background-color: rgb(229, 9, 20);
+    border: none;
+    margin-left: 5px;
+    border-radius: 4px;
+    color: #fff;
+    font-size:16px;
+    padding: 18px 50px;
+}
+.email-signup input{
+    padding: 18px 180px;
+    background-color: transparent;
+    border: 1px solid #fff;
+    border-radius: 4px;
+    background-color: rgb(34, 33, 33);
+    opacity: 0.5;
+}
+/* footer */
+.footer{
+margin-top: 30px;
+/* border-top: 6px solid #333; */
+color: #777;
+padding: 0px 150px;
+}
+.footer h2{
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 30px;
+    color: #fff;
+}
+.footer .col{
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.row{
+    display: flex;
+    justify-content: space-between;
+}
+.col a:visited{
+    color: rgba(255, 255, 255, 0);
+}
+.col a{
+    /* text-decoration: none; */
+}
+.footer .language{
+    color: #fff;
+    background-color: #000;
+    padding: 10px 20px;
+    border-radius: 3px;
+    border: 1px solid;
+}
+.footer .language img{
+    width: 10px;
+}
+.copyright{
+    font-size: 14px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.captcha{
+    margin-top: 20px;
+    font-size: 14px;
+}
